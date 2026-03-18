@@ -5,9 +5,8 @@
             <el-menu-item index="/home">首页</el-menu-item>
             <el-menu-item index="/news">新闻中心</el-menu-item>
             <el-menu-item index="/product">产品与服务</el-menu-item>
-            <el-menu-item index="/" @click="handleClick">登录</el-menu-item>
+            <el-menu-item index="/" @click="handleClick" class="login-menu-item">登录</el-menu-item>
         </el-menu>
-        <div class="right">门户官网</div>
     </div>
 </template>
 
@@ -28,6 +27,15 @@ const handleClick = () => {
     position: sticky;
     top: 0;
     z-index: 9999;
+}
+
+.el-menu {
+    display: flex;
+    justify-content: space-between;
+}
+
+.login-menu-item {
+    margin-left: auto;
 }
 
 .right {
